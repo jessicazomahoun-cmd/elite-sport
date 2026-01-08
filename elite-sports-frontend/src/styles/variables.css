@@ -1,0 +1,46 @@
+:root {
+  /* Couleurs principales */
+  --primary-green: #2E8B57;
+  --dark-green: #1E6B47;
+  --light-green: #3CB371;
+  --black: #111111;
+  --dark-gray: #333333;
+  --medium-gray: #666666;
+  --light-gray: #F5F5F5;
+  --white: #FFFFFF;
+  --accent-gold: #FFA500;
+  --accent-red: #FF6B6B;
+  
+  /* Typographie */
+  --font-main: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-heading: 'Montserrat', 'Segoe UI', sans-serif;
+  
+  /* Espacements */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+  
+  /* Bordures */
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 16px;
+  
+  /* Ombres */
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.1);
+  --shadow-md: 0 4px 8px rgba(0,0,0,0.15);
+  --shadow-lg: 0 8px 16px rgba(0,0,0,0.2);
+  
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+}
+
+/* Mode Nuit */
+[data-theme="dark"] {
+  --light-gray: #222222;
+  --white: #121212;
+  --black: #F5F5F5;
+  --dark-gray: #CCCCCC;
+}
